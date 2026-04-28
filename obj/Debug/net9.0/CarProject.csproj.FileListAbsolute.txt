@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\CarProject.exe
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\CarProject.deps.json
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\CarProject.runtimeconfig.json
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\CarProject.dll
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\CarProject.pdb
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.AssemblyInfo.cs
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.dll
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\refint\CarProject.dll
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.pdb
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.genruntimeconfig.cache
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\ref\CarProject.dll
+C:\Users\user\Desktop\CarProject\bin\Debug\net9.0\Bogus.dll
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\CarProject\obj\Debug\net9.0\CarProject.csproj.Up2Date
